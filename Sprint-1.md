@@ -1,5 +1,3 @@
-# Sprint 1
-
 This project was completed for BU ENG EC601's term project during the Fall 2020 semester. This project is focussed on the [Kaggle OSIC Pulmonary Fibrosis Progression challenge](https://www.kaggle.com/c/osic-pulmonary-fibrosis-progression). We have named out product **F-PuPS**, which stands for *Fibrotic Pulmonary Prediction System*.
 
 ## Product Mission
