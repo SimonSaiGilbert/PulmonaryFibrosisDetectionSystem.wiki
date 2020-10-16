@@ -16,7 +16,7 @@ TBD
 
 ## Definition of Architecture (Block Diagram)
 
-TBD
+![](https://github.com/shashankmanjunath/ec601-term-project/blob/master/F-PuPS%20Block%20Diagram.png)
 
 ## Technology Selection and Justification
 
