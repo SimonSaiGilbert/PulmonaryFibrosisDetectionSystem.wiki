@@ -22,7 +22,7 @@ TBD
 
 TBD
 
-## Functional demonstration of major user story
+## Functional Demonstration of Major User Story
 
 TBD
 
