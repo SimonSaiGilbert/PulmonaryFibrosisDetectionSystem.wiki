@@ -14,8 +14,8 @@ Once connected to the SCC, the data can be found here: */projectnb/ECE601/F-PuPS
 
 TBD
 
-### [3D Unet](https://arxiv.org/pdf/1606.06650.pdf)
-*This portion of the project based on the work of [GitHub user
+### [3D UNet](https://arxiv.org/pdf/1606.06650.pdf)
+*The code for the 3D UNet and the pretrained weights based on the work of [GitHub user
 rekalantar](https://github.com/rekalantar/CT_lung_3D_segmentation)*
 
 From rekalantar:  
