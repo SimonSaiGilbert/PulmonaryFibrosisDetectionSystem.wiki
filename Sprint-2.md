@@ -36,7 +36,7 @@ Colab and the dataset can be directly downloaded from the Kaggle database with p
 We modified the provided code to apply the model trained by rekalantar to the data from the Kaggle Pulmonary Fibrosis
 competition. We used the pretrained network provided by rekalantar, which was trained on data from the Kaggle Data Science Bowl 2017. We executed the model on one of our data volumes. Results are shown below:
 
-![](example_outputs.gif)
+![](https://github.com/shashankmanjunath/ec601-term-project/blob/smanjunath/project-3/example_outputs.gif)
 
 ## Definition of Architecture (Block Diagram)
 
