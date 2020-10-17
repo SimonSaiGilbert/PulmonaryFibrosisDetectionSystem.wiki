@@ -8,6 +8,14 @@ The Kaggle OSIC Pulmonary Fibrosis dataset was downloaded and is stored on non-b
 
 Once connected to the SCC, the data can be found here: */projectnb/ECE601/F-PuPS/kaggle/data*
 
+### Data Loading
+
+Data loading is accomplished by the `load_data` function in model_inference.py. We use the given scan parameters
+provided in the DICOM file to rescale the given data to Hounsfield Units (HU). This is a unit where pure water is 0 and
+high density material (e.g., bone) is 1.
+
+Each implementation requires a different scaling of the data. For example, the 3D UNet requires data be raw HU in the range [0, 1]. Bi-Directional ConvLSTM U-Net requires data to be converted from raw HU to [0, 255].
+
 ## Implementations Investigated
 
 ### [Bi-Directional ConvLSTM U-Net with Densely Connected Convolutions](https://arxiv.org/pdf/1909.00166.pdf)
