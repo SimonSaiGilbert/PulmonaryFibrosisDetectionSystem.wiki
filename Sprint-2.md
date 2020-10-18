@@ -18,10 +18,6 @@ Each implementation requires a different scaling of the data. For example, the 3
 
 ## Implementations Investigated
 
-### [Bi-Directional ConvLSTM U-Net with Densely Connected Convolutions](https://arxiv.org/pdf/1909.00166.pdf)
-
-TBD
-
 ### [3D UNet](https://arxiv.org/pdf/1606.06650.pdf)
 *The code for the 3D UNet and the pretrained weights based on the work of [GitHub user
 rekalantar](https://github.com/rekalantar/CT_lung_3D_segmentation)*
@@ -37,6 +33,22 @@ We modified the provided code to apply the model trained by rekalantar to the da
 competition. We used the pretrained network provided by rekalantar, which was trained on data from the Kaggle Data Science Bowl 2017. We executed the model on one of our data volumes. Results are shown below:
 
 ![](https://github.com/shashankmanjunath/ec601-term-project/blob/smanjunath/project-3/example_outputs.gif)
+
+### [Bi-Directional ConvLSTM U-Net with Densely Connected Convolutions](https://arxiv.org/pdf/1909.00166.pdf)
+
+*The code for the Bi-Directional ConvLSTM U-Net is based on the work of [GitHub user
+rezazad68](https://github.com/rezazad68/BCDU-Net)*
+
+In the paper referenced [here](https://arxiv.org/pdf/1909.00166.pdf), the authors explain that:
+> Among the existing networks, U-Net has been successfully applied on medical image segmentation. In this paper, we propose an extension of U-Net, Bi-directional ConvLSTM U-Net with Densely connected convolutions (BCDU-Net), for medical image segmentation, in which we take full advantages of U-Net, bi-directional ConvLSTM (BConvLSTM) and the mechanism of dense convolutions.
+
+The model is shown by the authors to achieve state of the art performance on retinal blood vessel segmentation, skin lesion segmentation, and lung nodule segmentation. An image of the network is shown below:
+
+![BCDU-Net block diagram](https://raw.githubusercontent.com/rezazad68/BCDU-Net/master/output_images/bcdunet.png)
+
+We began by replicating the results of the authors, using the SCC to train the model on the annotated dataset used by the authors. Once complete, we integrated our Kaggle IPF dataset with the model to achieve segmentation results. We do not have annotated IPF data so there are no score metrics available, however visually the results appear quite impressive. The results for one of our data volumes is shown below:
+
+![BCDU-Net IPF Results GIF](https://github.com/JakeHellman/BCDU-Net/blob/master/Lung%20Segmentation/my_sample_results.gif)
 
 ## Definition of Architecture (Block Diagram)
 
