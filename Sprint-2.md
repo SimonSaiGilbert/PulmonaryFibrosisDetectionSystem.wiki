@@ -56,7 +56,7 @@ We began by replicating the results of the authors, using the SCC to train the m
 
 ## Technology Selection and Justification
 
-TBD
+We have decided to move forward with the BCDU-Net demonstrated above. This decision was based upon the fact that the BCDU-Net implementation provided better results on our data than the 3D UNet. Therefore, we have selected the technology we will use for the *Trained Neural Net* portion of the block diagram above. In the upcoming sprints we will tackle technology selection for the *Storage* and *User Interface* blocks.
 
 ## Functional Demonstration of Major User Story
 
