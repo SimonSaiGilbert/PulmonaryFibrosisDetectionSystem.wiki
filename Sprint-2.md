@@ -60,5 +60,5 @@ TBD
 
 ## Functional Demonstration of Major User Story
 
-TBD
+For the functional demonstration, see GIF results in the section **Implementations Investigated**.
 
