@@ -50,6 +50,21 @@ We began by replicating the results of the authors, using the SCC to train the m
 
 ![BCDU-Net IPF Results GIF](https://github.com/JakeHellman/BCDU-Net/blob/master/Lung%20Segmentation/my_sample_results.gif)
 
+## [DeepLab](https://arxiv.org/pdf/1606.00915.pdf)
+*The code for the DeepLab Demo is sourced from the [Tensorflow Model Zoo on Github](https://github.com/tensorflow/models/tree/master/research/deeplab)*
+The model below shows the DeepLab architecture which at a high level is comprised by an encoder/decoder with the goal of segmenting images
+![DeepLab Architecture](https://github.com/SimonSaiGilbert/601ProductDesign/blob/master/Project%203/DeepLabArchitecture.png)
+
+The network outputs a segmentation map that looks like the image below. While the network performs very on "everyday" images like this, it is not trained for medical segmentation. Our data do not have pre-labeled segmentation masks, so we are unable to re-train the DeepLab architecture to suit the needs of this project.
+![DeepLab Segmentation Demo](https://github.com/SimonSaiGilbert/601ProductDesign/blob/master/Project%203/SegmentationExample.png)
+
+## TF Object Detection API based on [FasterRCNN](https://arxiv.org/pdf/1506.01497.pdf)+[InceptionResNet](https://arxiv.org/pdf/1602.07261.pdf) V2
+*The code for the TF Object Detection API is sourced from the [Tensorflow Model Zoo on Github](https://github.com/tensorflow/models/tree/master/research/deeplab)*
+
+This implementation is very successful at identifying common objects in images, but is ultimately not very useful for this project. The network segments images by drawing bounding boxes as shown below. While this can be used for a myriad of tasks, segmenting lungs which are oblong in shape is not one of them.
+
+![](https://github.com/SimonSaiGilbert/601ProductDesign/blob/master/Project%203/SegmentationExample.png)
+
 ## Definition of Architecture (Block Diagram)
 
 ![](https://github.com/shashankmanjunath/ec601-term-project/blob/master/F-PuPS%20Block%20Diagram.png)
