@@ -52,11 +52,12 @@ We began by replicating the results of the authors, using the SCC to train the m
 
 ## [DeepLab](https://arxiv.org/pdf/1606.00915.pdf)
 *The code for the DeepLab Demo is sourced from the [Tensorflow Model Zoo on Github](https://github.com/tensorflow/models/tree/master/research/deeplab)*
-The model below shows the DeepLab architecture which at a high level is comprised by an encoder/decoder with the goal of segmenting images
+
+The model below shows the DeepLab architecture which at a high level is comprised by an encoder/decoder with the goal of segmenting images.
 
 ![DeepLab Architecture](https://github.com/SimonSaiGilbert/601ProductDesign/blob/master/Project%203/DeepLabArchitecture.png)
 
-The network outputs a segmentation map that looks like the image below. While the network performs very on "everyday" images like this, it is not trained for medical segmentation. Our data do not have pre-labeled segmentation masks, so we are unable to re-train the DeepLab architecture to suit the needs of this project.
+The network outputs a segmentation map that might look like the image below. While the network performs well on images which contain "commonplace" objects, it is not trained for medical segmentation. Our data do not have pre-labeled segmentation masks, so we are unable to re-train the DeepLab architecture to suit the needs of this project.
 
 ![DeepLab Segmentation Demo](https://github.com/SimonSaiGilbert/601ProductDesign/blob/master/Project%203/SegmentationExample.png)
 
