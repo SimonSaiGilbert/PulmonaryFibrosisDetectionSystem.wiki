@@ -54,6 +54,14 @@ We began by replicating the results of the authors, using the SCC to train the m
 
 ![](https://github.com/shashankmanjunath/ec601-term-project/blob/master/F-PuPS%20Block%20Diagram.png)
 
+The general flow of our architecture is as follows:
+
+1. A clinician uploads their patients' scan to the user interface
+2. Scan is sent to system storage
+3. Scan is sent as input to trained neural network which generates prognosis
+4. Prognosis sent to storage
+5. Prognosis sent to user interface
+
 ## Technology Selection and Justification
 
 We have decided to move forward with the BCDU-Net demonstrated above. This decision was based upon the fact that the BCDU-Net implementation provided better results on our data than the 3D UNet. Therefore, we have selected the technology we will use for the *Trained Neural Net* portion of the block diagram above. In the upcoming sprints we will tackle technology selection for the *Storage* and *User Interface* blocks.
