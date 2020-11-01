@@ -9,3 +9,7 @@ TBD - Jake
 ## Evaluate Model on All Data
 
 TBD - Jake
+
+## Gaussian Process Based Model
+
+TBD - Shashank
