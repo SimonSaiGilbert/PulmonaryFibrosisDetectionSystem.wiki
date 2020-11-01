@@ -22,8 +22,5 @@ Gaussian processes are advantageous to our task of FVC prediction since they pro
 
 We use a standard Radial Basis Function (RBF) kernel in our Gaussian process model, and fit it to the training data. While we were able to achieve a reasonable Laplace log likelihood metric on the training data (-7.084), we are unable to achieve a reasonable metric on the testing data (-11.058). This indicates that, while some signal is present in the categorical training data, we require the lung CT scan image data in order to make further accurate predictions.
 
-
-Gaussian processes are advantageous to our task of FVC prediction since they allow us to <insert>. Additionally, they provide an accurate confidence interval on the given data, which is critical to accurate Laplace Log Likelihood calculation.
-
 ## Incorporating Patient Metadata
 In addition to each patient having a CT scan, they also have metadata from multiple doctors' visits. An example of this data is shown b
