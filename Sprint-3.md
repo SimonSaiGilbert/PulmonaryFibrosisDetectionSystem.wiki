@@ -16,3 +16,5 @@ During this sprint, we additionally worked on a model based entirely on the cate
 
 Gaussian processes are advantageous to our task of FVC prediction since they allow us to <insert>. Additionally, they provide an accurate confidence interval on the given data, which is critical to accurate Laplace Log Likelihood calculation.
 
+## Incorporating Patient Metadata
+
