@@ -12,7 +12,12 @@ TBD - Jake
 
 ## Feature Extraction
 
-We decided that lung volume would be a good initial feature to extract once we were able to accurately segment the lungs. We implemented code to sum the lung segmentation maps that additionally interacts with the DICOM metadata to calculate lung volume. Specifically, the code uses the CT scanner bore size and configured slice thickness to calculate an accurate lung volume using the entire 3D image.
+We decided that lung volume would be a good initial feature to extract once we were able to accurately segment the lungs. We implemented code to sum the lung segmentation maps that additionally interacts with the DICOM metadata to calculate lung volume. Specifically, the code uses the CT scanner reported pixel height and width, as well as configured slice thickness to calculate the size of each voxel in the scan. An accurate volume can then be calculated using the entire 3D image. An example is shown below.
+
+
+![](https://github.com/shashankmanjunath/ec601-term-project/blob/smanjunath/sprint_4/feature_extraction/test.png?raw=true)
+
+The reported volume for this particular slice is 84244.007 mm^3. This is inaccurate, as it includes the masked outer portions of the scan slice. We require more robust removal of the area outside the scan in order to report accurate lung volumes.
 
 ## Gaussian Process Based Model
 
