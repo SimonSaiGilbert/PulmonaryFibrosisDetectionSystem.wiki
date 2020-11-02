@@ -4,11 +4,49 @@ We worked to modify/adapt the original authors segmentation code to work cleanly
 
 ## Remove Image Border
 
-TBD - Jake
+We worked to remove the image border that resulted from the initial segmentation pass though the model. To eliminate the border, we multiplied the input image (to the model) with the results (from the model). Because the input image contains a clear region outside of the scan, we were able to threshold in this region and thereby remove it from the output images. An example of this processing is shown below:
+
+### Initial input to the model:
+
+![initial image](https://github.com/shashankmanjunath/ec601-term-project/blob/jhellman/segmentation/segmentation/processed_data/my_data_test%5B10%5D.png)
+
+### Direct output from the model:
+
+![output from model](https://github.com/shashankmanjunath/ec601-term-project/blob/jhellman/segmentation/segmentation/output/my_results%5B10%5D.png)
+
+### Results from post-processing to remove background
+
+![post-processed to remove background](https://github.com/shashankmanjunath/ec601-term-project/blob/jhellman/segmentation/segmentation/output/my_processed_results%5B10%5D.png)
 
 ## Evaluate Model on All Data
 
-TBD - Jake
+We developed a pipeline to manage processing of all data provided to us by the Kaggle competition. The pipeline looks as follows:
+
+### *DICOM file* --> **Pre-process** --> *numpy array* --> **Process with BCDU-Net** --> *numpy array* --> **Post-process** --> *numpy array*
+
+The final *numpy array* is ready available for further processing, such as feature extraction. The final results are saved according to *Patient ID* so that it can be matched with categorical data in our future sprints. It was revealing to see the data from several patients processed through the pipeline. Although the data on the first patient was quite good, various artifacts result from the different images from different patients. Some significant differences arise from the number of slices, slice thickness, and overall zoom/skew of the scan.
+
+Our dataset is made up of a separate test and train dataset. The test dataset includes five patients. The result of out pipeline on those five patients in shown below. The *relative* speed of the GIFs is based upon the number of slices in each scan.
+
+### Patient #1:
+
+![patient #1](https://github.com/shashankmanjunath/ec601-term-project/blob/jhellman/segmentation/segmentation/test_patient_gifs/ID00419637202311204720264.gif)
+
+### Patient #2:
+
+![patient #2](https://github.com/shashankmanjunath/ec601-term-project/blob/jhellman/segmentation/segmentation/test_patient_gifs/ID00421637202311550012437.gif)
+
+### Patient #3:
+
+![patient #3](https://github.com/shashankmanjunath/ec601-term-project/blob/jhellman/segmentation/segmentation/test_patient_gifs/ID00422637202311677017371.gif)
+
+### Patient #4:
+
+![patient #4](https://github.com/shashankmanjunath/ec601-term-project/blob/jhellman/segmentation/segmentation/test_patient_gifs/ID00423637202312137826377.gif)
+
+### Patient #5:
+
+![patient #5](https://github.com/shashankmanjunath/ec601-term-project/blob/jhellman/segmentation/segmentation/test_patient_gifs/ID00426637202313170790466.gif)
 
 ## Feature Extraction
 
