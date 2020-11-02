@@ -25,7 +25,10 @@ During this sprint, we additionally worked on a model based entirely on the cate
 
 Gaussian processes are advantageous to our task of FVC prediction since they provide an accurate confidence interval on the given data, which is critical to Laplace Log Likelihood calculation.  
 
-We use a standard Radial Basis Function (RBF) kernel in our Gaussian process model, and fit it to the training data. While we were able to achieve a reasonable Laplace log likelihood metric on the training data (-7.084), we are unable to achieve a reasonable metric on the testing data (-11.058). This indicates that, while some signal is present in the categorical training data, we require the lung CT scan image data in order to make further accurate predictions.
+We use a standard Radial Basis Function (RBF) kernel in our Gaussian process model, and fit it to the training data. While we were able to achieve a reasonable Laplace log likelihood metric on the training data (-7.084), we are unable to achieve a reasonable metric on the testing data (-11.058). This indicates that, while some signal is present in the categorical training data, we require the lung CT scan image data in order to make further accurate predictions. However, we must qualify this statement against the extremely simple RBF kernel we used - results can potentially be improved with some kernel engineering. We present the predicted test data parameters, predicted FVC, confidence interval, and true FVC in the table below.
+
+| Age | Sex | Smoking Status | Weeks Post-Scan | True FVC | Predicted FVC | Confidence interval |
+| --- | --- | ---            | ---             | ---      | ---           | ---                 |
 
 ## Incorporating Patient Metadata
 In addition to each patient having a CT scan, they also have metadata from multiple doctors' visits. An example of this data is shown below.
