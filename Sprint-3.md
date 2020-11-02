@@ -85,3 +85,9 @@ A proposed future architecture would be to take the output of our CNN and feed i
 ![](https://github.com/shashankmanjunath/ec601-term-project/blob/SimonSaiGilbert-patch-2/CNN_to_fc_diagram.jpg)
 
 We could concatenate the .csv data encoded into a one-hot (or some other encoding) and have the fully connected layers learn the features alongside the segmented lung scan. There are other possibilities such as adding the .csv data at some point in the CNN, but the logistics of that are less clear.
+
+## Looking ahead...Sprint 4
+
+Tasks we will tackle:
+* Resolve cropping issues for different size scans (see example above from Patient #2)
+* Remove area outside of imaging volume for accurate lung volume calculations
