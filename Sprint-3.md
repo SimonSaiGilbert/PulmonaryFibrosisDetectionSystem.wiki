@@ -75,6 +75,13 @@ We use a standard Radial Basis Function (RBF) kernel in our Gaussian process mod
 
 ## Incorporating Patient Metadata
 In addition to each patient having a CT scan, they also have metadata from multiple doctors' visits. An example of this data is shown below.
+
 ![](https://github.com/shashankmanjunath/ec601-term-project/blob/SimonSaiGilbert-patch-1/csvpic.png)
 
-Each patient can have a variable number of variable number of visits, so we needed an efficient way to read in 
+Each patient can have a variable number of variable number of visits, so we needed an efficient way to read in the csv data. We wrote a function which loads in all the patients' data into a nested dictionary which can be easily fed into a neural network.
+
+A proposed future architecture would be to take the output of our CNN and feed it through a few fully connected layers as shown below.
+
+https://github.com/shashankmanjunath/ec601-term-project/blob/SimonSaiGilbert-patch-2/CNN_to_fc_diagram.jpg
+
+We could concatenate the .csv data encoded into a one-hot (or some other encoding) and have the fully connected layers learn the features alongside the segmented lung scan. There are other possibilities such as adding the .csv data at some point in the CNN, but the logistics of that are less clear.
