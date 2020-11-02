@@ -26,7 +26,7 @@ We developed a pipeline to manage processing of all data provided to us by the K
 
 The final *numpy array* is ready available for further processing, such as feature extraction. The final results are saved according to *Patient ID* so that it can be matched with categorical data in our future sprints. It was revealing to see the data from several patients processed through the pipeline. Although the data on the first patient was quite good, various artifacts result from the different images from different patients. Some significant differences arise from the number of slices, slice thickness, and overall zoom/skew of the scan.
 
-Our dataset is made up of a separate test and train dataset. The test dataset includes five patients. The result of out pipeline on those five patients in shown below. The *relative* speed of the GIFs is based upon the number of slices in each scan.
+Our dataset is made up of a separate test and train dataset. The test dataset includes five patients. The result of our pipeline on those five patients in shown below. The *relative* speed of the GIFs is based upon the number of slices in each scan.
 
 ### Patient #1:
 
