@@ -91,3 +91,4 @@ We could concatenate the .csv data encoded into a one-hot (or some other encodin
 Tasks we will tackle:
 * Resolve cropping issues for different size scans (see example above from Patient #2)
 * Remove area outside of imaging volume for accurate lung volume calculations
+* Complete integration of patient metadata
