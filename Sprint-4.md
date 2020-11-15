@@ -11,7 +11,7 @@ Incoming CT Scans can have a varying number of slices, and we want to make use o
 
 ## Correcting for Different Scan Rows and Columns
 
-Earlier in the project we made an assumption that all DICOM CT scans would have the same width and height dimensions. We cropped the images to 512*512 with this assumption in mind. We know that the number of slices per patient varies. As we learned during the last sprint, unfortunately this was an invalid assumption and led us to crop out valuable information for scans larger than 512*512. We should have noticed this earlier because the row and column values are attributes of each DICOM file.
+Earlier in the project we made an assumption that all DICOM CT scans would have the same width and height dimensions. We cropped the images to 512\*512 with this assumption in mind. We know that the number of slices per patient varies. As we learned during the last sprint, unfortunately this was an invalid assumption and led us to crop out valuable information for scans larger than 512\*512. We should have noticed this earlier because the row and column values are attributes of each DICOM file.
 
 To correct for this, we implemented a scaling function using the scikit-image Python library. We now scale each slice of each patient's scan up or down so that the slice size of 512*512 is ready for processing by our network.
 
@@ -27,13 +27,13 @@ Returning to the aspects of our project other than the processing portion, we wa
 
 ![System Architecture Diagram](https://raw.githubusercontent.com/shashankmanjunath/ec601-term-project/master/F-PuPS%20Block%20Diagram.png)
 
-In the upcoming sprint, we intend to focus more on the two other blocks of our system, (i) User Interface and (ii) Storage.
+In the upcoming sprint, we intend to focus more on the two other blocks of our system, **User Interface** and **Storage**.
 
 During this sprint we explored potential avenues for implementing these blocks, specifically utilizing the AWS infrastructure. Our findings are summarized below. Discussion with the class for ideas and suggestions would be beneficial.
 
-Storage:
+### Storage:
 
-For now we plan to use a shared network drive on the BU SCC for storage of our application. This allows us to control access to the data and also to provide access to those who need it. In the future, if this product were to be expanded, we explored some AWS solutions that could be used for data storage or a database.
+For now we plan to use a shared network drive on the BU SCC for storage of F-PuPS data. This allows us to control access to the data and also to provide access to those who need it. In the case that this product were to be expanded in the future, we explored some AWS solutions that could be used for data storage or a database.
 
 - Amazon S3 (Free Tier - 12 months, 5 GB)
 	- Secure, durable, and scalable object storage infrastructure.
@@ -42,6 +42,6 @@ For now we plan to use a shared network drive on the BU SCC for storage of our a
 - AWS Storage Gateway (Free Tier - 100 GB)
 	- Hybrid cloud storage with seamless local integration and optimized data transfer.
 
-User Interface:
+### User Interface:
 
 We plan to continue using Python for the User Interface for our product. We intend to use the Tkinter Python library to support GUI development. This GUI will be responsible for prompting the user for files and/or patient information and will respond with a prognosis after processing the necessary files.
