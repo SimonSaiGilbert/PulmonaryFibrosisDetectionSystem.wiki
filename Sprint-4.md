@@ -11,7 +11,7 @@ Incoming CT Scans can have a varying number of slices, and we want to make use o
 
 ## Correcting for Different Scan Rows and Columns
 
-Earlier in the project we made an assumption that all DICOM CT scans would have the same width and height dimensions. We know that the number of slices per patient varied. As we learned during the last sprint, unfortunately this was an invalid assumption. The row and column values are attributes of each DICOM file that can be accessed.
+Earlier in the project we made an assumption that all DICOM CT scans would have the same width and height dimensions. We cropped the images to 512*512 with this assumption in mind. We know that the number of slices per patient varies. As we learned during the last sprint, unfortunately this was an invalid assumption and led us to crop out valuable information for scans larger than 512*512. We should have noticed this earlier because the row and column values are attributes of each DICOM file.
 
 To correct for this, we implemented a scaling function using the scikit-image Python library. We now scale each slice of each patient's scan up or down so that the slice size of 512*512 is ready for processing by our network.
 
