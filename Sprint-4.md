@@ -9,3 +9,39 @@ Fully Convolutional Neural Networks (FCNNs), as used in this project, place no c
     ![FCNN](https://miro.medium.com/max/3486/0*jIBAjzSynvcV-lvO.png)
 Incoming CT Scans can have a varying number of slices, and we want to make use of this information in a meaningful manner. However, TensorFlow does not easily enable passing varying input sizes into models. As an illustrative example, two of the scan inputs to our model have size `(1018, 512, 512)` and `(346, 512, 512)`. TensorFlow requires a tightly packed array input (e.g., numpy array). We cannot concatenate the models on axis 0, as this would mix each patient's data. However, if we expand the dimensionality of the array to `(1, num_slices, 512, 512)`, we can't concatenate on axis 0, as axis 1 does not match. Therefore, we decided to zero-pad our data to the maximum number of slices for each array, so all arrays have size `(1018, 512, 512)`. This is an inefficient solution, as it requires a large amount of memory to store large 3D arrays.
 
+## Correcting for Different Scan Rows and Columns
+
+Earlier in the project we made an assumption that all DICOM CT scans would have the same width and height dimensions. We know that the number of slices per patient varied. As we learned during the last sprint, unfortunately this was an invalid assumption. The row and column values are attributes of each DICOM file that can be accessed.
+
+To correct for this, we implemented a scaling function using the scikit-image Python library. We now scale each slice of each patient's scan up or down so that the slice size of 512*512 is ready for processing by our network.
+
+## Installing Packages Needed to Process All of the Train Data
+
+During the last sprint, once our processing pipeline was completed, we attempted to run the pipeline on all of the data available in the Kaggle dataset. After processing approximately 1/3 of the available data, the script halted with an error due to a missing package on the SCC.
+
+Using the conda virtual environment we were able to install the necessary dependency, GDCM. GDCM is a C++ library for working with DICOM datasets that can decompress JPEG, JPEG-LS and JPEG 2000 images. It appears that some of our patient data is compressed and required this library.
+
+## The Rest of Our Product
+
+Returning to the aspects of our project other than the processing portion, we wanted to look again at the system block diagram we proposed during Sprint 2.
+
+![System Architecture Diagram](https://raw.githubusercontent.com/shashankmanjunath/ec601-term-project/master/F-PuPS%20Block%20Diagram.png)
+
+In the upcoming sprint, we intend to focus more on the two other blocks of our system, (i) User Interface and (ii) Storage.
+
+During this sprint we explored potential avenues for implementing these blocks, specifically utilizing the AWS infrastructure. Our findings are summarized below. Discussion with the class for ideas and suggestions would be beneficial.
+
+Storage:
+
+For now we plan to use a shared network drive on the BU SCC for storage of our application. This allows us to control access to the data and also to provide access to those who need it. In the future, if this product were to be expanded, we explored some AWS solutions that could be used for data storage or a database.
+
+- Amazon S3 (Free Tier - 12 months, 5 GB)
+	- Secure, durable, and scalable object storage infrastructure.
+- Amazon RDS (Free Tier - 12 months, 750 Hours)
+	- Managed Relational Database Service for MySQL, PostgreSQL, MariaDB, Oracle BYOL, or SQL Server.
+- AWS Storage Gateway (Free Tier - 100 GB)
+	- Hybrid cloud storage with seamless local integration and optimized data transfer.
+
+User Interface:
+
+We plan to continue using Python for the User Interface for our product. We intend to use the Tkinter Python library to support GUI development. This GUI will be responsible for prompting the user for files and/or patient information and will respond with a prognosis after processing the necessary files.
