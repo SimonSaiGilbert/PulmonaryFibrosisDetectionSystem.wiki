@@ -45,3 +45,7 @@ For now we plan to use a shared network drive on the BU SCC for storage of F-PuP
 ### User Interface:
 
 We plan to continue using Python for the User Interface for our product. We intend to use the Tkinter Python library to support GUI development. This GUI will be responsible for prompting the user for files and/or patient information and will respond with a prognosis after processing the necessary files.
+
+### Biases in the Data
+
+
