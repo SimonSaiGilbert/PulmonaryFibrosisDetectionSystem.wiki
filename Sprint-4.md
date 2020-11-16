@@ -59,4 +59,6 @@ The split among the smoking statuses is more interesting. It would make sense th
 ### Correcting for Variable Size in Data
 After passing the CT scans through the CNN described above, we plan to unroll those that output and concatenate it with the patients' metadata. There is some variability to the length of the metadata because of the varying number of weeks for each patient. To compensate for this, we found that the maximum number of weeks of data for a given patient is 10 and implemented some functionality in our data reader to pad the other patients' data with zeros to match this length. 
 
+![](https://github.com/shashankmanjunath/ec601-term-project/blob/SimonSaiGilbert-patch-2/padding_example.png)
+
 We have yet to see if this produces decent results however because of the memory issues of processing the giant tensors described above.
