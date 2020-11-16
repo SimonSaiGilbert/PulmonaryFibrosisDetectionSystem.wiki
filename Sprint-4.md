@@ -47,8 +47,11 @@ For now we plan to use a shared network drive on the BU SCC for storage of F-PuP
 We plan to continue using Python for the User Interface for our product. We intend to use the Tkinter Python library to support GUI development. This GUI will be responsible for prompting the user for files and/or patient information and will respond with a prognosis after processing the necessary files.
 
 ### Biases in the Data
-There are 176 patients unique patients in our training data, and the distribution of their metadata have some biases in it.
+There are 176 patients unique patients in our training data, and the distribution of their metadata may have some biases in it.
 | Avg Num Weeks| % Female | % Male | % Never Smoked  | % Former Smoker | % Currently Smokes |
-|-----------------------|----------|--------|-----------------|-----------------|--------------------|
-| 8.8                   | 21%      | 79%    | 27.8%           | 67%             | 5.2%               |
+|--------------|----------|--------|-----------------|-----------------|--------------------|
+| 8.8          | 21%      | 79%    | 27.8%           | 67%             | 5.2%               |
 
+Men are more likely to get pulmonary fibrosis than women which explains the sex discrepancy, but this still may bias our findings more towards men (classic). 
+
+The split among the smoking statuses is more interesting. It would make sense that a lot of former smokers are having lung issues which fits with the larger representation of former smokers. Counterintuitively, smokers tend have a higher FVC values than non-smokers which could bias those data, but the significantly lower representation could balance out this bias and add some robustness to our dataset. 
