@@ -48,9 +48,7 @@ We plan to continue using Python for the User Interface for our product. We inte
 
 ### Biases in the Data
 There are 176 patients unique patients in our training data, and the distribution of their metadata have some biases in it.
-|   |   |   |   |   |
-|---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+| Avg Num Weeks of Data | % Female | % Male | % Never Smoked  | % Former Smoker | % Currently Smokes |   |
+|-----------------------|----------|--------|-----------------|-----------------|--------------------|---|
+| 8.8                   | 21%      | 79%    | 27.8%           | 67%             | 5.2%               |   |
 
