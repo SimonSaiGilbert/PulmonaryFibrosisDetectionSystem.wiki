@@ -57,7 +57,7 @@ Men are more likely to get pulmonary fibrosis than women which explains the sex 
 The split among the smoking statuses is more interesting. It would make sense that a lot of former smokers are having lung issues which fits with the larger representation of former smokers. Counterintuitively, smokers tend have a higher FVC values than non-smokers which could bias those data, but the significantly lower representation could balance out this bias and add some robustness to our dataset. 
 
 ### Correcting for Variable Size in Data
-After passing the CT scans through the CNN described above, we plan to unroll those that output and concatenate it with the patients' metadata. There is some variability to the length of the metadata because of the varying number of weeks for each patient. To compensate for this, we found that the maximum number of weeks of data for a given patient is 10 and implemented some functionality in our data reader to pad the other patients' data with zeros to match this length. 
+After passing the CT scans through the CNN described above, we plan to unroll those that output and concatenate it with the patients' metadata before feeding that vector through a few fully connected layers to get our FVC predictions. There is some variability to the length of the metadata because of the varying number of weeks for each patient. To compensate for this, we found that the maximum number of weeks of data for a given patient is 10 and implemented some functionality in our data reader to pad the other patients' data with zeros to match this length. 
 
 ![](https://github.com/shashankmanjunath/ec601-term-project/blob/SimonSaiGilbert-patch-2/padding_ex.png)
 
