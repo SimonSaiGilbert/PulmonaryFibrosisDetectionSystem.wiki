@@ -3,7 +3,7 @@
 
 During this sprint, we implemented a system with which we can input our data, both image and categorical, to an arbitrary neural network model. The system handles data input, graph compilation, metric tracking, and model weight saving. 
 
-To set this system up, we faced several setbacks, detailed below.
+To set this system up, we one major setback, detailed below.
 
 Fully Convolutional Neural Networks (FCNNs), as used in this project, place no constraint on image size. We counted on this attribute of FCNNs, as we cannot place guarantees on the size of the incoming scan data. We illustrate an FCNN below:
     ![FCNN](https://miro.medium.com/max/3486/0*jIBAjzSynvcV-lvO.png)
