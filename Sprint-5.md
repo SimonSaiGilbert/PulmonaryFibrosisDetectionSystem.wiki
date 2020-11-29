@@ -11,6 +11,6 @@ This provides us with a consistent array size on which to apply our downstream F
 
 ## Loss Function
 
-Prediction of FVC, rather than being the more standard classification type problem typically solved using neural network based techniques, is a regression problem. 
+Prediction of FVC, rather than being the more standard classification type problem typically solved using neural network based techniques, is a regression problem. Instead of deciding what class an image represents, we want our model to predict an analog FVC value. This requires using a regression-based loss function. Typically, in this situation, Mean Square Error (MSE) is used as a loss function. However, we decided to focus on Root Mean Square Error (RMSE) for more standard scaling. This allows us to easily compare our network loss over different loss functions, such as L1 loss. We experimented with different loss functions and found RMSE to lead to the best results.
 
 # Results
