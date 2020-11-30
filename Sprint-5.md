@@ -14,3 +14,15 @@ This provides us with a consistent array size on which to apply our downstream F
 Prediction of FVC, rather than being the more standard classification type problem typically solved using neural network based techniques, is a regression problem. Instead of deciding what class an image represents, we want our model to predict an analog FVC value. This requires using a regression-based loss function. Typically, in this situation, Mean Square Error (MSE) is used as a loss function. However, we decided to focus on Root Mean Square Error (RMSE) for more standard scaling. This allows us to easily compare our network loss over different loss functions, such as L1 loss. We experimented with different loss functions and found RMSE to lead to the best results.
 
 # Results
+
+Our first experiment consisted of loading in existing weights into our BCDU-Net backbone model, and adding convolutional layers combined with fully connected layers in order to integrate our categorical data with the segmentation maps generated from the segmentation maps. For a first experiment, we did not freeze the weights of our segmentation network, but rather allowed them to be changed by backpropagation. On our 5-user test dataset, we had the following results:
+
+| True FVC | Predicted FVC |
+|   ---    |      ---      |
+|   3020.0 |     2306.59   |
+|   2739.0 |     3048.71   |
+|   3294.0 |     3572.02.  |
+|   2925.0 |     3558.66   |
+|   1930.0 |     2593.07   |
+
+This corresponds to an RMSE of 519.37. This is a large RMSE value. Our next experiments will include freezing our segmentation model backbone, as well as modifying our "regression head" to improve model performance.
