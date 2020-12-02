@@ -59,7 +59,8 @@ As discussed in Sprint 4, we used Tkinter for this implementation. Some screensh
 ### Select an action
 ![select action](https://github.com/shashankmanjunath/ec601-term-project/blob/gui-dev/screenshots/select_action.png)
 
-# Simon to insert here about his implementation of the actions
+### View CT Scan
+![view ct scan](https://github.com/shashankmanjunath/ec601-term-project/blob/SimonSaiGilbert-patch-2/view_ct_scan.png)
 
 # For the Final Sprint
 
