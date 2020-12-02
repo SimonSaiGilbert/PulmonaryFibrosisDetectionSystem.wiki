@@ -25,7 +25,7 @@ Our first experiment consisted of loading in existing weights into our BCDU-Net 
 |   2925.0 |     3558.66   |
 |   1930.0 |     2593.07   |
 
-This corresponds to an RMSE of 519.37. This is a large RMSE value. Our next experiments will include freezing our segmentation model backbone, as well as modifying our "regression head" to improve model performance.
+This corresponds to an RMSE of 519.37, and a Laplace log likelihood of -12.684. For reference, the winning submission on Kaggle had a score of -6.83 (a less negative Laplace log likelihood value is better. This is a large RMSE value. Our next experiments will include freezing our segmentation model backbone, as well as modifying our "regression head" to improve model performance.
 
 For our next experiment, we froze network backbone weights, and only trained the regression head. In addition to training much more quickly (training the full model takes ~11.11 hours, while training just the regression head takes ~3.5 hours), this proved to be slightly more accurate, yielding the following results:
 
@@ -37,7 +37,7 @@ For our next experiment, we froze network backbone weights, and only trained the
 |   2925.0 |     2487.90   |
 |   1930.0 |     2768.04   |
 
-This corresponds to an RMSE of 437.98.
+This corresponds to an RMSE of 437.98, and corresponds to a Laplace Log Likelihood value of -10.707.
 
 # User Interface
 We also focused this sprint on how our final produce will function. We initially came up with a basic outline for operation. The outline is as follows:
