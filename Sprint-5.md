@@ -40,7 +40,7 @@ For our next experiment, we froze network backbone weights, and only trained the
 This corresponds to an RMSE of 437.98, and corresponds to a Laplace Log Likelihood value of -10.707.
 
 # User Interface
-We also focused this sprint on how our final produce will function. We initially came up with a basic outline for operation. The outline is as follows:
+We also focused this sprint on how our final product will function. We initially came up with a basic outline for operation. The outline is as follows:
 
 - Prompt user to select the patient they'd like to investigate (file picker)
 - Provide user with three options once they've selected a patient
@@ -65,7 +65,6 @@ As discussed in Sprint 4, we used Tkinter for this implementation. Some screensh
 
 In the final sprint, we will -
 - Improve results from the model
-- Compare results from our model with the results from the Kaggle competition
 - Finish tying together all of the features into the application
     - Viewing, segmenting, FVC prediction
 - Prepare poster and video
