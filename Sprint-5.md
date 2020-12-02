@@ -62,6 +62,11 @@ As discussed in Sprint 4, we used Tkinter for this implementation. Some screensh
 ### View CT Scan
 ![view ct scan](https://github.com/shashankmanjunath/ec601-term-project/blob/SimonSaiGilbert-patch-2/view_ct_scan.png)
 
+In progress:
+- Allow multiple scan slices to loaded into window
+- Add scroll bar
+- Run segmentation code from tkinter window
+
 # For the Final Sprint
 
 In the final sprint, we will -
