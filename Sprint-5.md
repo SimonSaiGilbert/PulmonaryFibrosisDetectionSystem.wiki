@@ -26,3 +26,34 @@ Our first experiment consisted of loading in existing weights into our BCDU-Net 
 |   1930.0 |     2593.07   |
 
 This corresponds to an RMSE of 519.37. This is a large RMSE value. Our next experiments will include freezing our segmentation model backbone, as well as modifying our "regression head" to improve model performance.
+
+# User Interface
+We also focused this sprint on how our final produce will function. We initially came up with a basic outline for operation. The outline is as follows:
+
+- Prompt user to select the patient they'd like to investigate (file picker)
+- Provide user with three options once they've selected a patient
+    - View the available CT scan data (before processing)
+    - View the segmented lung images (after segmentation)
+    - Predict the FVC value for the patient (after running model)
+
+As discussed in Sprint 4, we used Tkinter for this implementation. Some screenshots are shown below:
+
+### Opening window
+![opening window](https://github.com/shashankmanjunath/ec601-term-project/blob/gui-dev/screenshots/opening_screen.png)
+
+### Select patient
+![file picker](https://github.com/shashankmanjunath/ec601-term-project/blob/gui-dev/screenshots/file_picker.png)
+
+### Select an action
+![select action](https://github.com/shashankmanjunath/ec601-term-project/blob/gui-dev/screenshots/select_action.png)
+
+# Simon to insert here about his implementation of the actions
+
+# For the Final Sprint
+
+In the final sprint, we will -
+- Improve results from the model
+- Compare results from our model with the results from the Kaggle competition
+- Finish tying together all of the features into the application
+    - Viewing, segmenting, FVC prediction
+- Prepare poster and video
