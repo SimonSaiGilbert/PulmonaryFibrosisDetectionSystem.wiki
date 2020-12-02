@@ -21,11 +21,23 @@ Our first experiment consisted of loading in existing weights into our BCDU-Net 
 |   ---    |      ---      |
 |   3020.0 |     2306.59   |
 |   2739.0 |     3048.71   |
-|   3294.0 |     3572.02.  |
+|   3294.0 |     3572.02   |
 |   2925.0 |     3558.66   |
 |   1930.0 |     2593.07   |
 
 This corresponds to an RMSE of 519.37. This is a large RMSE value. Our next experiments will include freezing our segmentation model backbone, as well as modifying our "regression head" to improve model performance.
+
+For our next experiment, we froze network backbone weights, and only trained the regression head. In addition to training much more quickly (training the full model takes ~11.11 hours, while training just the regression head takes ~3.5 hours), this proved to be slightly more accurate, yielding the following results:
+
+| True FVC | Predicted FVC |
+|   ---    |      ---      |
+|   3020.0 |     2767.97   |
+|   2739.0 |     2688.72   |
+|   3294.0 |     2681.56   |
+|   2925.0 |     2487.90   |
+|   1930.0 |     2768.04   |
+
+This corresponds to an RMSE of 437.98.
 
 # User Interface
 We also focused this sprint on how our final produce will function. We initially came up with a basic outline for operation. The outline is as follows:
